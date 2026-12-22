@@ -21,12 +21,123 @@ export const contact = {
 export const navItems = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
+  { label: 'Artwork', href: '#artworks' },
   { label: 'Projects', href: '#projects' },
   { label: 'Applications', href: '#applications' },
   { label: 'Approach', href: '#approach' },
   { label: 'Clients', href: '#clients' },
   { label: 'Press', href: '#press' },
   { label: 'Contact', href: '#contact' },
+]
+
+export type ArtworkCategory = {
+  slug: 'wall-art' | 'murals' | 'sculptures' | 'canvas-paintings'
+  name: string
+  description: string
+  image: string
+  imageAlt: string
+  gallery: { src: string; alt: string }[]
+}
+
+export const artworkCategories: ArtworkCategory[] = [
+  {
+    slug: 'wall-art',
+    name: 'Wall Art',
+    description: 'Architectural compositions, tactile surfaces and wall-based works shaped for specific interiors.',
+    image: '/images/Wall art/Luxurious Coffeehouse Arches wall art work.png',
+    imageAlt: 'Architectural wall artwork integrated into a luxurious coffeehouse',
+    gallery: [
+      { src: '/images/Wall art/Vibrant Hallway Mural collage project.png', alt: 'Vibrant wall artwork arranged along a hallway' },
+      { src: '/images/Wall art/Earthy Boho Living Room wall art.png', alt: 'Earthy wall art in a contemporary living room' },
+      { src: '/images/Wall art/Colorful Floral wall painting  Reception Lobby.png', alt: 'Colorful floral wall painting in a reception lobby' },
+      { src: '/images/Wall art/Vibrant wall art Living Room.png', alt: 'Vibrant wall art composed for a living room' },
+      { src: '/images/Wall art/Wave Mountain wall pianting + mixed media.png', alt: 'Mixed-media mountain and wave wall painting' },
+      { src: '/images/Wall art/Mounain Series  wall pianting.png', alt: 'Mountain series wall painting' },
+      { src: '/images/Wall art/horse series wall art living room wall.png', alt: 'Horse series wall artwork in a living room' },
+      { src: '/images/Wall art/Festive Indian Courtyard with Cow wall art.png', alt: 'Indian courtyard wall artwork with a cow motif' },
+      { src: '/images/Wall art/Portico exterior wall art concept 2.png', alt: 'Exterior portico wall artwork concept' },
+      { src: '/images/Wall art/portico wall art concept.png', alt: 'Portico wall artwork concept' },
+      { src: '/images/Wall art/Kids wall art concept.png', alt: 'Contemporary wall art concept for a children’s space' },
+      { src: '/images/Wall art/tropical wall painting 3.jpg', alt: 'Tropical-themed wall painting' },
+      { src: '/images/Wall art/Cafe wall Art Completed Pic.jpg', alt: 'Completed cafe wall artwork' },
+    ],
+  },
+  {
+    slug: 'murals',
+    name: 'Murals',
+    description: 'Large-scale and site-specific murals that give architecture a distinctive visual identity.',
+    image: '/images/Murals/Warm Krishna and Radha Relief Alcove.png',
+    imageAlt: 'Warm relief mural alcove depicting Krishna and Radha',
+    gallery: [
+      { src: '/images/Murals/Warm Rustic Guesthouse Lounge mural.png', alt: 'Warm rustic mural in a guesthouse lounge' },
+      { src: '/images/Murals/Boho style rustic earthy colored mural.png', alt: 'Earth-toned boho style wall mural' },
+      { src: '/images/Murals/Luxurious Bronze Floral Foyer.png', alt: 'Floral mural and relief artwork in a bronze-toned foyer' },
+      { src: '/images/Murals/Bharatanatyam Dancer in Warm Studio Foyer.png', alt: 'Bharatanatyam dancer mural in a warm studio foyer' },
+      { src: '/images/Murals/boho style spa waiting room wall mural.png', alt: 'Boho style mural in a spa waiting room' },
+      { src: '/images/Murals/Earthy Abstract Plaques in a Warm Foyer.png', alt: 'Abstract mural plaques in a warm foyer' },
+      { src: '/images/Murals/Floral monocolor finish mural for living space.png', alt: 'Monochrome floral mural for a living space' },
+      { src: '/images/Murals/Warm Alcove with Sculptural Wall Art.png', alt: 'Warm alcove with sculptural wall mural' },
+      { src: '/images/Murals/Warm Minimalist Living Room with Sculptural Ginkgo Art.png', alt: 'Minimalist living room mural with sculptural ginkgo forms' },
+      { src: '/images/Murals/Warm Terracotta Botanical Entryway.png', alt: 'Terracotta botanical mural in an entryway' },
+      { src: '/images/Murals/Warm Terracotta Mural Stair case wall.png', alt: 'Terracotta mural across a staircase wall' },
+    ],
+  },
+  {
+    slug: 'sculptures',
+    name: 'Sculptures',
+    description: 'Three-dimensional works exploring material, form and the relationship between object and space.',
+    image: '/images/Sculptures/Bronze Foliage Sculpture at Industrial Campus.png',
+    imageAlt: 'Bronze foliage sculpture at an industrial campus',
+    gallery: [
+      { src: '/images/Sculptures/Golden Copper Spiral Sculpture in Modern Lobby.png', alt: 'Golden copper spiral sculpture in a modern lobby' },
+      { src: '/images/Sculptures/Bronze Double-Face Sculpture Lounge.png', alt: 'Bronze double-face sculpture in a lounge' },
+      { src: '/images/Sculptures/lady with the bird final pic.png', alt: 'Sculpture of a lady with a bird' },
+      { src: '/images/Sculptures/Lady with the fruit.jpg', alt: 'Figurative sculpture of a lady with fruit' },
+      { src: '/images/Sculptures/Modern Portico with Abstract Red Sculpture.png', alt: 'Abstract red sculpture in a modern portico' },
+      { src: '/images/Sculptures/Educational institution sculpture 2.png', alt: 'Sculpture for an educational institution' },
+      { src: '/images/Sculptures/Garden of Stone Figures sculptures.png', alt: 'Group of stone figure sculptures in a garden' },
+      { src: '/images/Sculptures/Warm Halo Deer Sculpture Display.png', alt: 'Deer sculpture displayed beneath a warm halo' },
+      { src: '/images/Sculptures/Charcoal Stone Peacock Planter Display.png', alt: 'Charcoal stone peacock planter sculpture' },
+      { src: '/images/Sculptures/Granite Dove Sculpture in Warm Lounge.png', alt: 'Granite dove sculpture in a warm lounge' },
+      { src: '/images/Sculptures/Rustic Profile Sculpture Garden.png', alt: 'Rustic profile sculpture in a garden' },
+      { src: '/images/Sculptures/Terracotta Bird Sculptures in Garden Patio.png', alt: 'Terracotta bird sculptures in a garden patio' },
+      { src: '/images/Sculptures/Terracotta Figures in a Golden Garden.png', alt: 'Terracotta figure sculptures in a golden garden' },
+      { src: '/images/Sculptures/Serene Terracotta Buddha Water Garden.png', alt: 'Terracotta Buddha sculpture beside a water garden' },
+      { src: '/images/Sculptures/Stone Fish Sculpture Garden at Dusk.png', alt: 'Stone fish sculpture in a garden at dusk' },
+      { src: '/images/Sculptures/Sculptural Face Planter in a Lush Garden.png', alt: 'Sculptural face planter in a lush garden' },
+      { src: '/images/Sculptures/Verdigris Girl’s Origami Boat Statue.png', alt: 'Verdigris sculpture of a girl with an origami boat' },
+      { src: '/images/Sculptures/Elegant Red-and-Black Sculpture Vignette.png', alt: 'Red-and-black sculptural vignette' },
+      { src: '/images/Sculptures/Liveing room mixed media inlay sculpture.jpg', alt: 'Mixed-media inlay sculpture in a living room' },
+      { src: '/images/Sculptures/Bull Sculpture tabel top mixed media.jpg', alt: 'Tabletop mixed-media bull sculpture' },
+    ],
+  },
+  {
+    slug: 'canvas-paintings',
+    name: 'Canvas Paintings',
+    description: 'Original paintings where texture, gesture and color become intimate studies of the world.',
+    image: '/images/canvas paintings/Foyer area sunset canvas paintings.jpg',
+    imageAlt: 'Sunset canvas paintings arranged in a refined foyer',
+    gallery: [
+      { src: '/images/canvas paintings/Mixed media series painting on canvas.jpg', alt: 'Mixed-media painting series on canvas' },
+      { src: '/images/canvas paintings/Mixed media canvas painting passage area.jpg', alt: 'Mixed-media canvas painting in a passage area' },
+      { src: '/images/canvas paintings/Mixed media canvas painting.jpg', alt: 'Mixed-media artwork on canvas' },
+      { src: '/images/canvas paintings/Mountain series living room canvas painting.jpg', alt: 'Mountain series canvas paintings in a living room' },
+      { src: '/images/canvas paintings/Foyer area village scape canvas painting.jpg', alt: 'Village landscape canvas painting in a foyer' },
+      { src: '/images/canvas paintings/Dineing area couch mixed media on canvas.jpg', alt: 'Mixed-media canvas artwork in a dining area' },
+      { src: '/images/canvas paintings/Birds flying mixed media canvas painting.jpg', alt: 'Canvas painting of birds in flight' },
+      { src: '/images/canvas paintings/Flying birds mixed media canvas paintings.jpg', alt: 'Series of flying-bird canvas paintings' },
+      { src: '/images/canvas paintings/mixed media flying birds canvas paintings.jpg', alt: 'Mixed-media flying-bird canvas paintings' },
+      { src: '/images/canvas paintings/Mixed media line art painting on canvas.jpg', alt: 'Mixed-media line art painting on canvas' },
+      { src: '/images/canvas paintings/Mixed media painting on wood.jpg', alt: 'Mixed-media painting on wood' },
+      { src: '/images/canvas paintings/Lion semi realsitic painting on canvas.jpg', alt: 'Semi-realistic lion painting on canvas' },
+      { src: '/images/canvas paintings/Jesus mixed media painting on canvas.jpg', alt: 'Mixed-media canvas painting with a Jesus motif' },
+      { src: '/images/canvas paintings/passage area abstratct canvas painting.jpg', alt: 'Abstract canvas painting in a passage area' },
+      { src: '/images/canvas paintings/Sea scape boat series canvas paintings.jpg', alt: 'Seascape and boat series on canvas' },
+      { src: '/images/canvas paintings/Sitout area rising sun mixed media canvas painting.jpg', alt: 'Rising sun mixed-media canvas painting in a sit-out area' },
+      { src: '/images/canvas paintings/textures mixed media canvas painting.jpg', alt: 'Textured mixed-media canvas painting' },
+      { src: '/images/canvas paintings/canvas paintings 16.jpg', alt: 'Canvas painting from the artist collection' },
+    ],
+  },
 ]
 
 export const images = {
@@ -211,10 +322,9 @@ export const clients: { name: string; logo: string; width: number; height: numbe
 
 export const press = {
   publication: 'The Times of India',
-  // TODO: add the real article image path, verified excerpt and article URL
-  image: null as string | null,
-  excerpt: null as string | null,
-  articleUrl: null as string | null,
+  image: '/images/press/times-of-india.svg',
+  excerpt: 'Widely recognised for excellence, with an indubitable presence in the industry.',
+  articleUrl: '#',
 }
 
 export const commissionOfferings = [

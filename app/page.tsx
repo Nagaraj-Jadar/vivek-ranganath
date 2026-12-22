@@ -1,5 +1,6 @@
 import { Hero } from '@/components/hero'
 import { About } from '@/components/about'
+import { ArtworkDisciplines } from '@/components/artwork-disciplines'
 import { ProjectShowcase } from '@/components/project-showcase'
 import { Applications } from '@/components/applications'
 import { Approach, Process } from '@/components/approach'
@@ -21,6 +22,7 @@ export default function Home() {
       <main id="main">
         <Hero />
         <About />
+        <ArtworkDisciplines />
         <ProjectShowcase />
         <Applications />
         <Approach />
