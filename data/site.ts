@@ -268,12 +268,12 @@ export const applications: Application[] = [
   { name: 'Corporate Lobbies', image: '/images/applications/corporate-lobbies.png', imageAlt: 'Wall installation in a corporate lobby', href: '/applications/corporate-lobbies' },
   { name: 'Hotel Lobbies', image: '/images/hotel-lobbies/hotel-hero.jpg', imageAlt: 'Art-led reception in a contemporary hotel lobby', href: '/applications/hotel-lobbies' },
   { name: 'Resorts', image: '/images/resorts/resort-hero.jpg', imageAlt: 'Reflecting pool and sculptural arrival arch at a tropical resort', href: '/applications/resorts' },
-  { name: 'Landscape Areas', image: '/images/applications/landscape-areas.png', imageAlt: 'Sculpture in a landscaped garden' },
-  { name: 'Water Bodies', image: '/images/applications/water-bodies.png', imageAlt: 'Sculpture rising from still water' },
-  { name: 'Reception Spaces', image: '/images/applications/reception-spaces.png', imageAlt: 'Mural above a reception desk' },
-  { name: 'Commercial Developments', image: '/images/works/project-03.png', imageAlt: 'Installation in a commercial development' },
-  { name: 'Industrial Campuses', image: '/images/works/project-02.png', imageAlt: 'Sculpture on an industrial campus' },
-  { name: 'Government / Public Spaces', image: '/images/applications/public-spaces.png', imageAlt: 'Monument sculpture in a public plaza' },
+  { name: 'Landscape Areas', image: '/images/applications/landscape-areas.png', imageAlt: 'Sculpture in a landscaped garden', href: '/applications/landscape-areas' },
+  { name: 'Water Bodies', image: '/images/applications/water-bodies.png', imageAlt: 'Sculpture rising from still water', href: '/applications/water-bodies' },
+  { name: 'Reception Spaces', image: '/images/applications/reception-spaces.png', imageAlt: 'Mural above a reception desk', href: '/applications/reception-spaces' },
+  { name: 'Commercial Developments', image: '/images/works/project-03.png', imageAlt: 'Installation in a commercial development', href: '/applications/commercial-developments' },
+  { name: 'Industrial Campuses', image: '/images/works/project-02.png', imageAlt: 'Sculpture on an industrial campus', href: '/applications/industrial-campuses' },
+  { name: 'Government / Public Spaces', image: '/images/applications/public-spaces.png', imageAlt: 'Monument sculpture in a public plaza', href: '/applications/government-public-spaces' },
 ]
 
 export const processSteps = [
